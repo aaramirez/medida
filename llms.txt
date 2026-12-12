@@ -1,0 +1,31 @@
+# Teoría de la medida
+
+> Teoría de la medida visual e interactiva: medir conjuntos, la integral de Lebesgue y los teoremas de convergencia, con laboratorios, ejemplos y ejercicios resueltos.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/medida/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/medida/curso-completo.md
+
+## Parte 1 · Medir conjuntos
+
+- [01. Límites de conjuntos](https://aaramirez.github.io/medida/01-limites-de-conjuntos.md)
+- [02. σ-álgebras](https://aaramirez.github.io/medida/02-sigma-algebras.md)
+- [03. Medidas](https://aaramirez.github.io/medida/03-medidas.md)
+- [04. La medida de Lebesgue](https://aaramirez.github.io/medida/04-medida-de-lebesgue.md)
+
+## Parte 2 · Integrar
+
+- [05. Funciones medibles](https://aaramirez.github.io/medida/05-funciones-medibles.md)
+- [06. La integral de Lebesgue](https://aaramirez.github.io/medida/06-integral-de-lebesgue.md)
+- [07. Teoremas de convergencia](https://aaramirez.github.io/medida/07-teoremas-de-convergencia.md)
+- [08. Convergencia y espacios Lp](https://aaramirez.github.io/medida/08-espacios-lp.md)
+
+## Parte 3 · Derivar y multiplicar
+
+- [09. Derivar e integrar](https://aaramirez.github.io/medida/09-derivar-e-integrar.md)
+- [10. Medida producto y Fubini](https://aaramirez.github.io/medida/10-medida-producto.md)
+
+## Apéndices
+
+- [A. Notación](https://aaramirez.github.io/medida/notacion.md)
+- [B. Índice de enunciados](https://aaramirez.github.io/medida/enunciados.md)
